@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+padding: 0;
+}
+.contact-btn{
+ background-color: #7C4EE4 !important;
+    color: white !important;
+    width: 150px;
+    text-align: center;
+}
+.blog-link{
+    color: #7C4EE4;
+}
+.about-link{
+    color: black;
+}
+.hero-heading{
+    color: rgb(255, 255, 255) !important;
+}
+.hero-section{
+background-color: #7C4EE4;
+}
+.hero-bg {
+    background-color: #7C4EE4;
+}
